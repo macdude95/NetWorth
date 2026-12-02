@@ -163,6 +163,21 @@
       "mortgage_balance": 561425.38,
       "income": 400000,
       "expenses": 108000
+    },
+    {
+      "date": "2026-12-01",
+      "accounts": {
+        "michael_robinhood_retirement": 161758.42,
+        "michael_robinhood_taxable": 484000,
+        "michael_fidelity_401k": 294169.77,
+        "chris_robinhood_retirement": 88937.60,
+        "chris_fidelity_401k": 65516.61,
+        "chris_invesco_ira": 11671.54
+      },
+      "home_equity": 608458.77,
+      "mortgage_balance": 560095.23,
+      "income": 400000,
+      "expenses": 108000
     }
   ]
 }
